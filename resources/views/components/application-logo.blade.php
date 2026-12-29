@@ -1,0 +1,1 @@
+<img src="{{ asset('img/lppmlogo.png') }}" alt="Logo LPPM AMIK Taruna" {{ $attributes }}>

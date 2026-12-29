@@ -1,0 +1,562 @@
+/**
+ * Neubrutalism Full Theme Style - Comprehensive & Responsive
+ * LPPM AMIK Taruna
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+/* =============================================
+   CSS VARIABLES
+   ============================================= */
+:root {
+    --neu-black: #253325; /* Very Dark Moss / Black substitute */
+    --neu-white: #ffffff; /* Warm Parchment / Sand */
+    --neu-primary: #3f6e4a; /* Leaf Green */
+    --neu-primary-dark: #204027; /* Deep Pine */
+    --neu-primary-light: #d1e0d3; /* Pale Sage */
+    --neu-yellow: #db9c56; /* Wood / Golden Earth */
+    --neu-blue: #5d8e8b; /* River Stone Blue-Green */
+    --neu-pink: #c48b8b; /* Soft Clay / Rose */
+    --neu-green: #67a672; /* Fresh Grass */
+    --neu-orange: #d17043; /* Terracotta */
+    --neu-red: #a8473a; /* Earthy Brick Red */
+    --neu-shadow: 4px 4px 0px var(--neu-black);
+    --neu-shadow-lg: 6px 6px 0px var(--neu-black);
+    --neu-shadow-hover: 2px 2px 0px var(--neu-black);
+    --neu-border: 2px solid var(--neu-black);
+    --neu-radius: 12px;
+    --neu-font: 'Space Grotesk', sans-serif;
+    --neu-bg: #e1ddc6; /* Natural Khaki/Moss background */
+}
+
+/* =============================================
+   BASE STYLES & TYPOGRAPHY
+   ============================================= */
+body {
+    background-color: var(--neu-bg) !important;
+    font-family: var(--neu-font) !important;
+    color: var(--neu-black) !important;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--neu-font) !important;
+    font-weight: 800 !important;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+}
+
+/* =============================================
+   SIDEBAR NEUBRUTALISM
+   ============================================= */
+.main-sidebar {
+    background-color: var(--neu-white) !important;
+    border-right: var(--neu-border) !important;
+    box-shadow: none !important;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.sidebar-brand {
+    border-bottom: var(--neu-border) !important;
+    height: 80px !important;
+    line-height: 80px !important;
+    background: var(--neu-white) !important;
+}
+
+.sidebar-brand a {
+    color: var(--neu-black) !important;
+    font-weight: 800 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.sidebar-brand img {
+    background-color: transparent !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    object-fit: contain;
+}
+
+.sidebar-menu li.menu-header {
+    color: #555 !important;
+    font-weight: 800 !important;
+    font-size: 12px !important;
+    margin-top: 20px !important;
+}
+
+.sidebar-menu li a {
+    font-weight: 700 !important;
+    font-size: 15px !important;
+    padding: 15px 25px !important;
+    transition: all 0.2s ease !important;
+}
+
+.sidebar-menu li a i {
+    font-size: 18px !important;
+    margin-right: 15px !important;
+}
+
+.sidebar-menu li a:hover, .sidebar-menu li.active a {
+    background-color: var(--neu-primary) !important;
+    color: #fff !important;
+    transform: translateX(5px);
+}
+
+/* =============================================
+   NAVBAR NEUBRUTALISM
+   ============================================= */
+.main-navbar {
+    background-color: var(--neu-white) !important;
+    border-bottom: var(--neu-border) !important;
+    box-shadow: none !important;
+    height: 80px !important;
+}
+
+.main-navbar .nav-link {
+    color: var(--neu-black) !important;
+    font-weight: 700 !important;
+}
+
+.main-navbar .nav-link-user {
+    border: var(--neu-border) !important;
+    background: var(--neu-white) !important;
+    border-radius: var(--neu-radius) !important;
+    box-shadow: var(--neu-shadow) !important;
+    padding: 8px 15px !important;
+    transition: all 0.2s ease !important;
+    color: var(--neu-black) !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.main-navbar .nav-link-user div,
+.main-navbar .nav-link-user i,
+.main-navbar .nav-link-user span {
+    color: var(--neu-black) !important;
+    font-weight: 800 !important;
+}
+
+.main-navbar .nav-link-user:hover {
+    transform: translate(-3px, -3px) !important;
+    box-shadow: var(--neu-shadow-lg) !important;
+}
+
+/* =============================================
+   CARDS & CONTAINERS
+   ============================================= */
+.card {
+    border: var(--neu-border) !important;
+    border-radius: var(--neu-radius) !important;
+    box-shadow: var(--neu-shadow) !important;
+    margin-bottom: 30px !important;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+    overflow: hidden;
+    background: var(--neu-white) !important;
+}
+
+.card:hover {
+    transform: translate(-5px, -5px);
+    box-shadow: var(--neu-shadow-lg) !important;
+}
+
+.card-header {
+    background-color: var(--neu-white) !important;
+    border-bottom: var(--neu-border) !important;
+    padding: 20px 25px !important;
+}
+
+.card-header h4 {
+    font-size: 18px !important;
+    color: var(--neu-black) !important;
+}
+
+/* =============================================
+   TABLES
+   ============================================= */
+.table-responsive {
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    overflow-x: visible !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+.table-responsive > .table {
+    width: 100% !important;
+}
+
+.table {
+    border-collapse: collapse !important;
+}
+
+.table thead th {
+    background-color: var(--neu-primary) !important;
+    color: #fff !important;
+    font-size: 14px !important;
+    padding: 12px 15px !important;
+    border: 1px solid rgba(0,0,0,0.15) !important;
+}
+
+.table td, .table th {
+    padding: 12px 15px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    border: 1px solid #d0cfc9 !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    white-space: normal;
+}
+
+/* =============================================
+   BUTTONS
+   ============================================= */
+.btn {
+    border: var(--neu-border) !important;
+    border-radius: var(--neu-radius) !important;
+    box-shadow: var(--neu-shadow) !important;
+    font-weight: 800 !important;
+    text-transform: uppercase;
+    padding: 12px 25px !important;
+    transition: all 0.2s ease !important;
+}
+
+.btn:hover {
+    transform: translate(-4px, -4px) !important;
+    box-shadow: var(--neu-shadow-lg) !important;
+}
+
+.btn:active {
+    transform: translate(2px, 2px) !important;
+}
+
+.btn-primary { background-color: var(--neu-primary) !important; color: #fff !important; }
+.btn-warning { background-color: var(--neu-yellow) !important; color: var(--neu-black) !important; }
+.btn-success { background-color: var(--neu-green) !important; color: #fff !important; }
+.btn-danger { background-color: var(--neu-red) !important; color: #fff !important; }
+
+/* Remove button fix */
+.remove-anggota, .remove-hibah {
+    box-shadow: 2px 2px 0 var(--neu-black) !important;
+    border-radius: 5px !important;
+    width: 30px !important;
+    height: 30px !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 20px !important;
+    line-height: 1 !important;
+}
+
+/* =============================================
+   STAT CARDS & TICKERS
+   ============================================= */
+.neu-ticker {
+    background: var(--neu-black);
+    color: #fff;
+    padding: 15px 0;
+    overflow: hidden;
+    border: var(--neu-border);
+    margin-bottom: 30px;
+    position: relative;
+    white-space: nowrap;
+}
+
+.neu-ticker-inner {
+    display: inline-block;
+    padding-left: 100%;
+    animation: ticker-walk 40s linear infinite;
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+@keyframes ticker-walk {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+.neu-stat-card {
+    transition: all 0.3s ease;
+}
+
+.neu-stat-icon {
+    width: 60px !important;
+    height: 60px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: var(--neu-border) !important;
+    border-radius: 10px !important;
+    font-size: 24px !important;
+    box-shadow: 3px 3px 0 var(--neu-black) !important;
+}
+
+/* Walking Row for Cards */
+.neu-scrolling-wrapper {
+    overflow-x: auto;
+    display: flex;
+    gap: 20px;
+    padding: 20px 5px;
+    scrollbar-width: none;
+}
+
+.neu-scrolling-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+/* =============================================
+   ANIMATIONS
+   ============================================= */
+/* SWEETALERT NEUBRUTALISM */
+.swal2-neubrutalism {
+    border: 4px solid var(--neu-black) !important;
+    border-radius: var(--neu-radius) !important;
+    box-shadow: 10px 10px 0 var(--neu-black) !important;
+}
+.swal2-neubrutalism .swal2-title {
+    color: var(--neu-black) !important;
+    font-weight: 800 !important;
+    text-transform: uppercase;
+}
+.swal2-neubrutalism .swal2-confirm {
+    background-color: var(--neu-primary) !important;
+    color: white !important;
+    border: 3px solid var(--neu-black) !important;
+    box-shadow: 4px 4px 0 var(--neu-black) !important;
+    border-radius: 5px !important;
+    font-weight: 700 !important;
+}
+.swal2-neubrutalism .swal2-cancel {
+    background-color: var(--neu-yellow) !important;
+    color: var(--neu-black) !important;
+    border: 3px solid var(--neu-black) !important;
+    box-shadow: 4px 4px 0 var(--neu-black) !important;
+    border-radius: 5px !important;
+    font-weight: 700 !important;
+}
+
+@keyframes neu-slide-up {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes neu-pop {
+    0% { transform: scale(0.9); opacity: 0; }
+    70% { transform: scale(1.05); }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.neu-animate-up { animation: neu-slide-up 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; }
+.neu-animate-pop { animation: neu-pop 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; }
+
+/* =============================================
+   RESPONSIVE DESIGN
+   ============================================= */
+@media (max-width: 991px) {
+    .main-sidebar {
+        border-right: none !important;
+        box-shadow: 10px 0 30px rgba(0,0,0,0.1) !important;
+    }
+
+    .sidebar-show .main-sidebar {
+        border-right: var(--neu-border) !important;
+    }
+
+    .main-navbar {
+        height: 70px !important;
+    }
+
+    .section .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 767px) {
+    body { font-size: 14px; }
+    .card-header { padding: 15px !important; }
+    .card-body { padding: 15px !important; }
+    .btn { padding: 10px 15px !important; font-size: 12px !important; }
+}
+
+/* =============================================
+   LANDING PAGE SPECIFIC
+   ============================================= */
+.navbar-guest {
+    border-bottom: var(--neu-border) !important;
+    background-color: #fff !important;
+    padding: 15px 0 !important;
+}
+
+.navbar-guest .navbar-brand {
+    color: var(--neu-black) !important;
+    font-weight: 900 !important;
+    font-size: 24px !important;
+}
+
+.navbar-guest .nav-link {
+    color: var(--neu-black) !important;
+    font-weight: 800 !important;
+    font-size: 15px !important;
+}
+
+.navbar-guest .btn-login {
+    background: var(--neu-primary) !important;
+    color: #fff !important;
+    border: var(--neu-border) !important;
+    box-shadow: 4px 4px 0 var(--neu-black) !important;
+}
+
+.hero-section {
+    padding: 100px 0 !important;
+    border-bottom: var(--neu-border) !important;
+    background: linear-gradient(135deg, #1a9c5b 0%, #127a43 100%) !important;
+    position: relative !important;
+    overflow: hidden !important;
+    color: #fff !important;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.22) 2.5px, transparent 2.5px);
+    background-size: 32px 32px;
+    pointer-events: none;
+    animation: moveDotsSideways 24s linear infinite !important;
+    -webkit-animation: moveDotsSideways 24s linear infinite !important;
+    will-change: background-position;
+}
+
+@keyframes moveDotsSideways {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 320px 0;
+    }
+}
+
+.hero-section * {
+    color: #fff !important;
+}
+
+.section-title-custom {
+    font-size: 32px !important;
+    padding: 20px 40px !important;
+    border: var(--neu-border) !important;
+    background: var(--neu-white) !important;
+    display: inline-block !important;
+    box-shadow: 10px 10px 0 var(--neu-black) !important;
+    margin-bottom: 40px !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 14px; }
+::-webkit-scrollbar-track { background: var(--neu-bg); }
+::-webkit-scrollbar-thumb {
+    background: var(--neu-black);
+    border: 3px solid var(--neu-bg);
+    border-radius: 10px;
+}
+
+/* SMALL NEUBRUTALISM BUTTON */
+.neu-btn-sm {
+    border: 2px solid var(--neu-black) !important;
+    box-shadow: 3px 3px 0 var(--neu-black) !important;
+    transition: all 0.1s ease;
+}
+
+.neu-btn-sm:active {
+    transform: translate(2px, 2px);
+}
+
+/* =============================================
+   DATATABLES OVERRIDES
+   ============================================= */
+.dataTables_wrapper {
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+}
+.dataTables_wrapper .row {
+    margin-bottom: 12px;
+}
+.dataTables_filter input,
+.dataTables_length select {
+    max-width: 100% !important;
+}
+
+/* Mobile Responsive DataTables Controls */
+@media (max-width: 767.98px) {
+    .dataTables_wrapper {
+        padding: 10px 5px !important;
+    }
+    .dataTables_wrapper .row {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    .dataTables_wrapper .col-sm-12,
+    .dataTables_wrapper .col-md-6,
+    .dataTables_wrapper .col-md-5,
+    .dataTables_wrapper .col-md-7 {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+    .dataTables_length, .dataTables_filter {
+        text-align: center !important;
+        float: none !important;
+        margin-bottom: 12px !important;
+        width: 100% !important;
+    }
+    .dataTables_filter input {
+        width: 100% !important;
+        margin-left: 0 !important;
+        display: block;
+        margin-top: 5px;
+    }
+    .dataTables_info {
+        text-align: center !important;
+        float: none !important;
+        font-size: 12px !important;
+        margin-bottom: 10px !important;
+    }
+    .dataTables_paginate {
+        text-align: center !important;
+        float: none !important;
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 3px !important;
+        width: 100% !important;
+    }
+    .dataTables_wrapper .dataTables_paginate .paginate_button {
+        padding: 4px 8px !important;
+        font-size: 11px !important;
+        margin: 2px !important;
+    }
+    .table-responsive > .table,
+    .table-responsive table.dataTable {
+        min-width: 650px !important;
+    }
+    .table td, .table thead th {
+        padding: 10px 10px !important;
+        font-size: 13px !important;
+    }
+}
