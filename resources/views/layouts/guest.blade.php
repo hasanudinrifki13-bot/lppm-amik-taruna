@@ -67,6 +67,8 @@
         main .btn-outline-dark:hover, section .btn-outline-dark:hover{ background:#127a43 !important; color:#fff !important; }
         .lppm-stat{ border:1px solid #e0e9e1 !important; border-radius:18px !important; box-shadow:0 12px 30px rgba(32,64,39,.09) !important; }
         @media (max-width:767.98px){ .section-title-custom{ font-size:21px !important; padding:11px 22px !important; } }
+        .neu-ticker{ background:#127a43 !important; border:none !important; }
+        .neu-ticker-inner{ color:#fff !important; }
     </style>
     @stack('styles')
 </head>
