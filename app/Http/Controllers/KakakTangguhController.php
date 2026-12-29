@@ -302,12 +302,12 @@ class KakakTangguhController extends Controller
                     while ($cell->firstChild) $cell->removeChild($cell->firstChild);
                     if (is_numeric($val) && !preg_match('/^0\d/', (string) $val)) {
                         $cell->removeAttribute('t');
-                        $v = $doc->createElementNS($ns, 'v', (string) $val);
+                        $v = $doc->createElementNS($ns, 'v'); $v->appendChild($doc->createTextNode((string) $val));
                         $cell->appendChild($v);
                     } else {
                         $cell->setAttribute('t', 'inlineStr');
                         $is = $doc->createElementNS($ns, 'is');
-                        $t = $doc->createElementNS($ns, 't', (string) $val);
+                        $t = $doc->createElementNS($ns, 't'); $t->appendChild($doc->createTextNode((string) $val));
                         $t->setAttribute('xml:space', 'preserve');
                         $is->appendChild($t);
                         $cell->appendChild($is);
