@@ -57,6 +57,16 @@
                 padding-right: 12px !important;
             }
         }
+
+        /* Bagian setelah hero: bayangan lembut, tanpa kotak hitam tebal */
+        .section-title-custom{ display:inline-block !important; background:#fff !important; color:#127a43 !important; border:1px solid #cfe3d4 !important; border-radius:999px !important; padding:14px 34px !important; box-shadow:0 10px 26px rgba(18,122,67,.13) !important; font-size:28px !important; letter-spacing:.02em !important; }
+        main .card, section .card{ border:1px solid #e0e9e1 !important; border-radius:18px !important; box-shadow:0 12px 30px rgba(32,64,39,.09) !important; overflow:hidden; transition:transform .18s ease, box-shadow .18s ease; }
+        main .card:hover, section .card:hover{ transform:translateY(-4px); box-shadow:0 18px 40px rgba(32,64,39,.14) !important; }
+        main .btn-dark, section .btn-dark{ background:linear-gradient(135deg,#1a9c5b,#127a43) !important; border:none !important; border-radius:999px !important; box-shadow:0 8px 20px rgba(18,122,67,.25) !important; color:#fff !important; }
+        main .btn-outline-dark, section .btn-outline-dark{ border:1.5px solid #127a43 !important; color:#127a43 !important; border-radius:999px !important; box-shadow:none !important; background:#fff !important; }
+        main .btn-outline-dark:hover, section .btn-outline-dark:hover{ background:#127a43 !important; color:#fff !important; }
+        .lppm-stat{ border:1px solid #e0e9e1 !important; border-radius:18px !important; box-shadow:0 12px 30px rgba(32,64,39,.09) !important; }
+        @media (max-width:767.98px){ .section-title-custom{ font-size:21px !important; padding:11px 22px !important; } }
     </style>
     @stack('styles')
 </head>

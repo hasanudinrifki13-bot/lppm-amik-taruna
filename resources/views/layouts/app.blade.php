@@ -1070,11 +1070,6 @@
 
                     </ul>
 
-                    <div class="mt-4 mb-4 p-3 hide-sidebar-mini">
-                        <a href="#" class="btn btn-primary btn-lg btn-block btn-icon-split">
-                            TA Amirzada Shafir
-                        </a>
-                    </div>
                 </aside>
             </div>
 
@@ -1084,7 +1079,7 @@
 
             <footer class="main-footer">
                 <div class="footer-left">
-                    Copyright &copy; 2026 <div class="bullet"></div> AMIK Taruna Probolinggo
+                    Copyright &copy; 2026 <div class="bullet"></div> AMIK Taruna Probolinggo <div class="bullet"></div> TA Amirzada Shafir
                 </div>
                 <div class="footer-right">
                     v1.1
