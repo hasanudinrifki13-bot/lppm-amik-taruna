@@ -47,7 +47,7 @@ class KakakTangguhController extends Controller
 
     public function lokasi(Request $request)
     {
-        $file = storage_path('app/templates/lokasi-kakak-tangguh.json');
+        $file = file_exists(storage_path('app/templates/lokasi-kakak-tangguh.json')) ? storage_path('app/templates/lokasi-kakak-tangguh.json') : resource_path('kakak-tangguh/lokasi-kakak-tangguh.json');
         abort_unless(file_exists($file), 404);
         $data = json_decode(file_get_contents($file), true);
         $level = $request->query('level', 'provinsi');
@@ -127,7 +127,7 @@ class KakakTangguhController extends Controller
             return back()->with('error', 'Belum bisa diekspor, data belum lengkap — ' . implode(' | ', $masalah));
         }
 
-        $template = storage_path('app/templates/template-program-dinamis.xlsx');
+        $template = file_exists(storage_path('app/templates/template-program-dinamis.xlsx')) ? storage_path('app/templates/template-program-dinamis.xlsx') : resource_path('kakak-tangguh/template-program-dinamis.xlsx');
         abort_unless(file_exists($template), 500, 'Template Kakak Tangguh belum ada di storage/app/templates/.');
         $writes = [];
         $rows = ['Program' => 2, 'Sumber Dana' => 2, 'Mitra' => 2, 'Luaran' => 2,
